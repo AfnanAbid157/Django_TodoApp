@@ -4,4 +4,4 @@ Users can quickly add tasks through an input field, and the new task appears ins
 task titles, with changes automatically saved to the backend. Tasks can also be deleted in real time, giving the application a fast and dynamic feel.
 
 ![image url](https://github.com/AfnanAbid157/Django_TodoApp/blob/46341c2f12245ee4bad1dac7580c8a25ab21667f/Dark_Mood_Image.png)
-![image url]()
+![image url](https://github.com/AfnanAbid157/Django_TodoApp/blob/a23d5a3f23728e79e85ba2348db913ece7b779a9/ToDO_image.png)
