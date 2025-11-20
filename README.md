@@ -3,5 +3,5 @@ It provides a smooth user experience by performing all task operations—adding,
 Users can quickly add tasks through an input field, and the new task appears instantly through an AJAX request. Inline editing allows users to update
 task titles, with changes automatically saved to the backend. Tasks can also be deleted in real time, giving the application a fast and dynamic feel.
 
-![image url]()
+![image url](https://github.com/AfnanAbid157/Django_TodoApp/blob/46341c2f12245ee4bad1dac7580c8a25ab21667f/Dark_Mood_Image.png)
 ![image url]()
