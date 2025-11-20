@@ -1,0 +1,7 @@
+This Django Todo App is a modern, responsive task management application built using Django, Bootstrap 5, SortableJS, and JavaScript’s Fetch API. 
+It provides a smooth user experience by performing all task operations—adding, editing, deleting, and reordering—without requiring a page refresh. 
+Users can quickly add tasks through an input field, and the new task appears instantly through an AJAX request. Inline editing allows users to update
+task titles, with changes automatically saved to the backend. Tasks can also be deleted in real time, giving the application a fast and dynamic feel.
+
+![image url]()
+![image url]()
